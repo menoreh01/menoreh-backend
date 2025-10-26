@@ -1,0 +1,37 @@
+[
+  {
+    "id": "p1",
+    "name": "Reafter Slim Hoodie",
+    "price": "199000",
+    "image": "https://via.placeholder.com/600x400?text=Reafter+Hoodie",
+    "link": "https://shopee.example/product1"
+  },
+  {
+    "id": "p2",
+    "name": "Reafter Classic Tee",
+    "price": "99000",
+    "image": "https://via.placeholder.com/600x400?text=Reafter+Tee",
+    "link": "https://tokopedia.example/product2"
+  },
+  {
+    "id": "p3",
+    "name": "Reafter Cap",
+    "price": "59000",
+    "image": "https://via.placeholder.com/600x400?text=Reafter+Cap",
+    "link": "https://shopee.example/product3"
+  },
+  {
+    "id": "p4",
+    "name": "Reafter Tote Bag",
+    "price": "79000",
+    "image": "https://via.placeholder.com/600x400?text=Reafter+Bag",
+    "link": "https://tokopedia.example/product4"
+  },
+  {
+    "id": "p5",
+    "name": "Reafter Sticker Pack",
+    "price": "25000",
+    "image": "https://via.placeholder.com/600x400?text=Reafter+Sticker",
+    "link": "https://shopee.example/product5"
+  }
+]
